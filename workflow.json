@@ -1,0 +1,86 @@
+{
+  "workflow_name": "Resume Chatbot Application",
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-04",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 100
+      }
+    },
+    {
+      "id": "resume_chat_agent",
+      "type": "Agent",
+      "label": "Resume Chat Agent",
+      "nodeCategory": "agent",
+      "agent_id": "695ac282a45696ac999e18f3",
+      "position": {
+        "x": 400,
+        "y": 100
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 100
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "resume_chat_agent"
+    },
+    {
+      "source": "resume_chat_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "695ac282a45696ac999e18f3",
+      "agent_name": "Resume Chat Agent",
+      "agent_type": "single",
+      "description": "Answers questions about professional experience, skills, education, and projects by searching the uploaded resume. Responds conversationally while maintaining accuracy to resume content.",
+      "agent_role": "Professional Resume Assistant",
+      "agent_goal": "Answer questions about professional experience, skills, education, and projects by searching the resume knowledge base and providing conversational responses",
+      "provider_id": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "knowledge_base": {
+        "rag_id": "695ac27a1fd00875a2eb6830",
+        "rag_name": "resumeknowledgebasep8ku",
+        "kb_name": "Resume Knowledge Base",
+        "kb_description": "Resume content for Q&A chatbot",
+        "files_ingested": [
+          {
+            "filename": "resume.pdf",
+            "url": "https://asset.lyzr.app/C6yRDwpp"
+          }
+        ]
+      },
+      "tool_configs": [],
+      "status": "active"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "695ac27a1fd00875a2eb6830",
+      "rag_name": "resumeknowledgebasep8ku",
+      "kb_name": "Resume Knowledge Base",
+      "kb_description": "Resume content for Q&A chatbot",
+      "files_ingested": 1,
+      "ingestion_status": "in_progress"
+    }
+  ]
+}

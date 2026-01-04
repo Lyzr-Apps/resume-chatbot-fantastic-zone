@@ -1,0 +1,43 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695ac282a45696ac999e18f3",
+  "agent_purpose": "assistant",
+  "description": "Conversational responses about professional experience, skills, education, and projects from resume knowledge base",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resume Chat Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "Based on Suraj's resume, he has an impressive technical background with extensive experience in both Quality Assurance (QA) and Full-Stack Development. Let me break down his technical experience for you:\n\nTechnical Skills:\n- QA & Testing: Proficient in manual testing, functional testing, regression testing, API testing, and mobile testing\n- Development: Full-Stack Developer skilled in React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, and Tailwind CSS\n- Tools: Experienced with Postman, Qase, JIRA, Git, GitHub/GitLab, Cloudinary, and Stripe\n\nProfessional Experience:\n1. QA Lead at Digital Successions Solutions (06/2023 - 05/2024):\n- Led a team of 3 QA engineers\n- Improved test case traceability and productivity\n- Streamlined QA-Developer collaboration, reducing bug fix turnaround time by 20%\n\n2. Software Engineer in Testing II at GeekyAnts (04/2022 - 04/2023):\n- Designed comprehensive test plans\n- Achieved a 95% bug detection rate\n- Collaborated with cross-functional teams in Agile environments\n\nPersonal Projects:\n- Full Stack Job Portal: Built with React.js, Tailwind CSS, Node.js, and Express.js\n- Full Stack Ecommerce App: Implemented cart management, checkout functionality, and Stripe payment integration\n\nHis technical background showcases a unique combination of strong QA expertise and full-stack development skills."
+  },
+  "test_timestamp": "2026-01-04T19:42:07.688154",
+  "test_passed": false
+}

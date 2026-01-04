@@ -1,0 +1,15 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695ac282a45696ac999e18f3",
+  "test_message": "What is Suraj's technical background and experience?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-04T19:42:07.687283",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Based on Suraj's resume, he has an impressive technical background with extensive experience in both Quality Assurance (QA) and Full-Stack Development. Let me break down his technical experience for you:\n\nTechnical Skills:\n- QA & Testing: Proficient in manual testing, functional testing, regression testing, API testing, and mobile testing\n- Development: Full-Stack Developer skilled in React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, and Tailwind CSS\n- Tools: Experienced with Postman, Qase, JIRA, Git, GitHub/GitLab, Cloudinary, and Stripe\n\nProfessional Experience:\n1. QA Lead at Digital Successions Solutions (06/2023 - 05/2024):\n- Led a team of 3 QA engineers\n- Improved test case traceability and productivity\n- Streamlined QA-Developer collaboration, reducing bug fix turnaround time by 20%\n\n2. Software Engineer in Testing II at GeekyAnts (04/2022 - 04/2023):\n- Designed comprehensive test plans\n- Achieved a 95% bug detection rate\n- Collaborated with cross-functional teams in Agile environments\n\nPersonal Projects:\n- Full Stack Job Portal: Built with React.js, Tailwind CSS, Node.js, and Express.js\n- Full Stack Ecommerce App: Implemented cart management, checkout functionality, and Stripe payment integration\n\nHis technical background showcases a unique combination of strong QA expertise and full-stack development skills."
+  },
+  "raw_response": "Based on Suraj's resume, he has an impressive technical background with extensive experience in both Quality Assurance (QA) and Full-Stack Development. Let me break down his technical experience for you:\n\nTechnical Skills:\n- QA & Testing: Proficient in manual testing, functional testing, regression testing, API testing, and mobile testing\n- Development: Full-Stack Developer skilled in React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, and Tailwind CSS\n- Tools: Experienced with Postman, Qase, JIRA, Git, GitHub/GitLab, Cloudinary, and Stripe\n\nProfessional Experience:\n1. QA Lead at Digital Successions Solutions (06/2023 - 05/2024):\n- Led a team of 3 QA engineers\n- Improved test case traceability and productivity\n- Streamlined QA-Developer collaboration, reducing bug fix turnaround time by 20%\n\n2. Software Engineer in Testing II at GeekyAnts (04/2022 - 04/2023):\n- Designed comprehensive test plans\n- Achieved a 95% bug detection rate\n- Collaborated with cross-functional teams in Agile environments\n\nPersonal Projects:\n- Full Stack Job Portal: Built with React.js, Tailwind CSS, Node.js, and Express.js\n- Full Stack Ecommerce App: Implemented cart management, checkout functionality, and Stripe payment integration\n\nHis technical background showcases a unique combination of strong QA expertise and full-stack development skills."
+}
